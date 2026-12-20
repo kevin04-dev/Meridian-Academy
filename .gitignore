@@ -1,12 +1,36 @@
-node_modules/
-dist/
-.env
-*.log
-coverage/
-backend/prisma/dev.db
-.DS_Store
 
-# Local development database cluster and private uploads
-.pgdata/
-backend/uploads/
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
 backend/api.log
+
+# Database files
+backend/prisma/dev.db
+*.sqlite
+*.sqlite3
+.pgdata/
+
+# Private uploads
+backend/uploads/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+
