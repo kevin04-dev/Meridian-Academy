@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+coverage/
+backend/prisma/dev.db
+.DS_Store
+
+# Local development database cluster and private uploads
+.pgdata/
+backend/uploads/
+backend/api.log

@@ -1,0 +1,1135 @@
+
+> meridian-academy-api@1.0.0 dev
+> tsx watch --clear-screen=false src/server.ts
+
+Meridian Academy API listening on http://localhost:5000
+Environment: development
+[req]    [33m401[0m GET    /api/notifications 65.9ms
+[req]    [32m200[0m POST   /api/auth/refresh 361.3ms
+[req]    [36m304[0m GET    /api/notifications 219.4ms user=STUDENT
+[req]    [32m200[0m GET    /api/health 2.8ms
+[req]    [33m401[0m GET    /api/notifications 2.0ms
+[req]    [32m200[0m POST   /api/auth/refresh 192.6ms
+[req]    [36m304[0m GET    /api/notifications 52.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 80.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 123.4ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 998.8ms
+[req]    [32m200[0m POST   /api/auth/login 1117.0ms
+[req]    [32m200[0m POST   /api/auth/login 1187.2ms
+[req]    [32m200[0m POST   /api/auth/login 966.3ms
+[req]    [32m200[0m POST   /api/auth/login 1098.4ms
+[req]    [32m200[0m POST   /api/auth/login 762.2ms
+[req]    [32m200[0m POST   /api/auth/login 742.3ms
+[req]    [32m200[0m POST   /api/auth/login 849.4ms
+[req]    [32m200[0m GET    /api/auth/me 16.3ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 15.0ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 14.4ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/auth/me 14.8ms user=BURSAR
+[req]    [32m200[0m GET    /api/auth/me 15.7ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 14.1ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 17.0ms user=STOREKEEPER
+[req]    [33m403[0m POST   /api/users 7.0ms user=ADMINISTRATOR
+[req]    [33m403[0m PUT    /api/admin/permissions/roles/ADMINISTRATOR 28.5ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/users 43.1ms user=ADMINISTRATOR
+[req]    [33m403[0m POST   /api/users/anything/roles 6.5ms user=ADMINISTRATOR
+[req]    [32m201[0m POST   /api/users 792.0ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m PUT    /api/admin/permissions/users/does-not-exist 32.2ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m PUT    /api/admin/permissions/users/cmx38v41n0010uuj85ej44ng1 180.7ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m DELETE /api/admin/permissions/users/cmx38v41n0010uuj85ej44ng1/finance.view 43.7ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m POST   /api/users/cmx38v41n0010uuj85ej44ng1/deactivate 48.0ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m POST   /api/users/anyone/roles 19.7ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admin/permissions/matrix 56.7ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m GET    /api/admissions 34.0ms user=ADMISSION_OFFICER
+[req]    [33m403[0m GET    /api/finance/invoices 52.3ms user=ADMISSION_OFFICER
+[req]    [33m403[0m GET    /api/payroll/structures 57.8ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/finance/invoices 130.6ms user=BURSAR
+[req]    [32m200[0m GET    /api/finance/arrears 143.4ms user=BURSAR
+[req]    [33m403[0m GET    /api/admissions 35.5ms user=BURSAR
+[req]    [33m403[0m GET    /api/payroll/structures 41.6ms user=BURSAR
+[req]    [32m200[0m GET    /api/transport/routes 100.3ms user=TRANSPORT_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 33.1ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/inventory/items 131.2ms user=STOREKEEPER
+[req]    [33m403[0m GET    /api/finance/invoices 50.1ms user=STOREKEEPER
+[req]    [33m403[0m GET    /api/staff 28.0ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/payroll/structures 65.2ms user=HR_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 42.8ms user=HR_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 40.0ms user=TEACHER
+[req]    [32m200[0m GET    /api/students 28.5ms user=TEACHER
+[req]    [36m304[0m GET    /api/notifications 48.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 125.5ms user=STUDENT
+3:29:19 PM [tsx] change in ./src\routes\admissions.ts Restarting...
+3:29:20 PM [tsx] change in ./src\routes\staff.ts Restarting...
+Meridian Academy API listening on http://localhost:5000
+Environment: development
+[req]    [32m200[0m POST   /api/auth/login 1074.4ms
+[req]    [32m200[0m POST   /api/auth/login 701.2ms
+[req]    [32m200[0m POST   /api/auth/login 793.2ms
+[req]    [32m200[0m POST   /api/auth/login 777.6ms
+[req]    [32m200[0m POST   /api/auth/login 731.1ms
+[req]    [32m200[0m POST   /api/auth/login 864.5ms
+[req]    [32m200[0m POST   /api/auth/login 858.8ms
+[req]    [32m200[0m POST   /api/auth/login 798.7ms
+[req]    [32m200[0m GET    /api/auth/me 18.3ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 11.9ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 18.5ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/auth/me 16.1ms user=BURSAR
+[req]    [32m200[0m GET    /api/auth/me 15.7ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 14.7ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 13.8ms user=STOREKEEPER
+[req]    [33m403[0m POST   /api/users 16.0ms user=ADMINISTRATOR
+[req]    [33m403[0m PUT    /api/admin/permissions/roles/ADMINISTRATOR 42.7ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/users 208.2ms user=ADMINISTRATOR
+[req]    [33m403[0m POST   /api/users/anything/roles 17.3ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 416.0ms user=STUDENT
+[req]    [32m201[0m POST   /api/users 851.5ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m PUT    /api/admin/permissions/users/does-not-exist 68.5ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m PUT    /api/admin/permissions/users/cmx38wp02000wuuhk3bayb9iy 50.7ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m DELETE /api/admin/permissions/users/cmx38wp02000wuuhk3bayb9iy/finance.view 33.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m POST   /api/users/cmx38wp02000wuuhk3bayb9iy/deactivate 26.5ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m POST   /api/users/anyone/roles 9.7ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admin/permissions/matrix 46.0ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admissions 165.8ms user=ADMISSION_OFFICER
+[req]    [33m403[0m GET    /api/finance/invoices 51.5ms user=ADMISSION_OFFICER
+[req]    [33m403[0m GET    /api/payroll/structures 40.5ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/finance/invoices 66.4ms user=BURSAR
+[req]    [32m200[0m GET    /api/finance/arrears 49.4ms user=BURSAR
+[req]    [33m403[0m GET    /api/admissions 26.0ms user=BURSAR
+[req]    [33m403[0m GET    /api/payroll/structures 39.3ms user=BURSAR
+[req]    [32m200[0m GET    /api/transport/routes 61.2ms user=TRANSPORT_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 32.1ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/inventory/items 40.9ms user=STOREKEEPER
+[req]    [33m403[0m GET    /api/finance/invoices 40.9ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/staff 49.4ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/payroll/structures 35.1ms user=HR_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 29.5ms user=HR_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 32.3ms user=TEACHER
+[req]    [32m200[0m GET    /api/students 22.5ms user=TEACHER
+[req]    [36m304[0m GET    /api/notifications 45.2ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 830.4ms
+[req]    [32m200[0m POST   /api/auth/login 703.8ms
+[req]    [32m200[0m GET    /api/students 30.3ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/subjects 41.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/teacher-assignments 16.4ms user=SUPER_ADMINISTRATOR
+[req]    [32m201[0m POST   /api/assignments 82.5ms user=SUPER_ADMINISTRATOR
+[req]    [33m422[0m POST   /api/assignments 26.3ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m POST   /api/assignments 20.2ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m POST   /api/assignments 16.6ms user=STUDENT
+[req]    [32m200[0m GET    /api/classes 17.4ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments/cmx38xc8x001huuhkqvu8pj24 108.8ms user=STUDENT
+[req]    [32m201[0m POST   /api/assignments 48.2ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m GET    /api/assignments/cmx38xchf001tuuhkdaypm7qk 24.3ms user=STUDENT
+[req]    [32m200[0m DELETE /api/assignments/cmx38xchf001tuuhkdaypm7qk 30.3ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments/cmx38xc8x001huuhkqvu8pj24 23.9ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments 34.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments/my 45.1ms user=STUDENT
+[req]    [32m201[0m POST   /api/assignments/cmx38xc8x001huuhkqvu8pj24/submissions 33.4ms user=STUDENT
+[req]    [33m400[0m POST   /api/assignments/cmx38xc8x001huuhkqvu8pj24/submissions 15.4ms user=STUDENT
+[req]    [33m409[0m POST   /api/assignments/cmx38xc8x001huuhkqvu8pj24/submissions 22.0ms user=STUDENT
+[req]    [32m200[0m GET    /api/assignments/cmx38xc8x001huuhkqvu8pj24/submissions 60.1ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m PATCH  /api/assignments/submissions/cmx38xcnm002cuuhkck4h22d8 19.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m PATCH  /api/assignments/submissions/cmx38xcnm002cuuhkck4h22d8 43.2ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments/my 21.2ms user=STUDENT
+[req]    [32m200[0m DELETE /api/assignments/cmx38xc8x001huuhkqvu8pj24 20.5ms user=SUPER_ADMINISTRATOR
+[req]    [33m404[0m GET    /api/assignments/cmx38xc8x001huuhkqvu8pj24 29.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m POST   /api/auth/login 847.5ms
+[req]    [32m200[0m POST   /api/auth/login 731.6ms
+[req]    [32m200[0m POST   /api/auth/login 893.6ms
+[req]    [32m200[0m POST   /api/auth/login 765.6ms
+[req]    [32m200[0m GET    /api/examinations 48.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/students 25.0ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi 17.7ms user=TEACHER
+[req]    [32m200[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi 44.1ms user=CLASS_TEACHER
+[req]    [32m200[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi 29.7ms user=CLASS_TEACHER
+[req]    [32m200[0m GET    /api/examinations/seed-exam-midterm-2026/remarks 21.3ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi/principal 19.7ms user=CLASS_TEACHER
+[req]    [32m200[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi/principal 27.6ms user=PRINCIPAL
+[req]    [33m403[0m GET    /api/reports/documents/report-card/cmw6peh4f003wuuwwlkspzqxi.pdf 29.2ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m GET    /api/reports/documents/id-card/cmw6peh4f003wuuwwlkspzqxi.pdf 25.5ms user=SUPER_ADMINISTRATOR
+[req]    [33m401[0m GET    /api/reports/documents/id-card/cmw6peh4f003wuuwwlkspzqxi.pdf 0.9ms
+[req]    [32m200[0m GET    /api/notifications 63.8ms user=STUDENT
+[req]    [32m200[0m GET    /api/notifications 54.6ms user=STUDENT
+3:31:15 PM [tsx] change in ./src\routes\reportDocuments.ts Restarting...
+3:31:16 PM [tsx] change in ./src\routes\auth.ts Restarting...
+3:31:16 PM [tsx] change in ./src\routes\payroll.ts Restarting...
+3:31:17 PM [tsx] change in ./src\routes\reportsExtended.ts Restarting...
+Meridian Academy API listening on http://localhost:5000
+Environment: development
+[req]    [36m304[0m GET    /api/notifications 519.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 112.4ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 7.4ms
+[req]    [32m200[0m POST   /api/auth/refresh 444.1ms
+[req]    [36m304[0m GET    /api/notifications 61.1ms user=PRINCIPAL
+[req]    [32m200[0m POST   /api/auth/logout 24.8ms
+[req]    [36m304[0m GET    /api/notifications 48.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 40.6ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 1497.6ms
+[req]    [32m200[0m POST   /api/auth/login 803.6ms
+[req]    [32m200[0m GET    /api/students 53.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/subjects 94.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/teacher-assignments 21.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m201[0m POST   /api/assignments 118.0ms user=SUPER_ADMINISTRATOR
+[req]    [33m422[0m POST   /api/assignments 17.2ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m POST   /api/assignments 16.3ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m POST   /api/assignments 14.6ms user=STUDENT
+[req]    [32m200[0m GET    /api/classes 21.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments/cmx391b1k000buu5cn45ueyot 40.0ms user=STUDENT
+[req]    [32m201[0m POST   /api/assignments 38.2ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m GET    /api/assignments/cmx391b86000nuu5clus1r9tt 19.2ms user=STUDENT
+[req]    [32m200[0m DELETE /api/assignments/cmx391b86000nuu5clus1r9tt 42.3ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments/cmx391b1k000buu5cn45ueyot 46.4ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments 55.4ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments/my 33.6ms user=STUDENT
+[req]    [32m201[0m POST   /api/assignments/cmx391b1k000buu5cn45ueyot/submissions 36.1ms user=STUDENT
+[req]    [33m400[0m POST   /api/assignments/cmx391b1k000buu5cn45ueyot/submissions 15.1ms user=STUDENT
+[req]    [33m409[0m POST   /api/assignments/cmx391b1k000buu5cn45ueyot/submissions 27.7ms user=STUDENT
+[req]    [32m200[0m GET    /api/assignments/cmx391b1k000buu5cn45ueyot/submissions 29.1ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m PATCH  /api/assignments/submissions/cmx391bfm0016uu5c653xgmxl 33.7ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m PATCH  /api/assignments/submissions/cmx391bfm0016uu5c653xgmxl 47.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/assignments/my 36.2ms user=STUDENT
+[req]    [32m200[0m DELETE /api/assignments/cmx391b1k000buu5cn45ueyot 28.7ms user=SUPER_ADMINISTRATOR
+[req]    [33m404[0m GET    /api/assignments/cmx391b1k000buu5cn45ueyot 23.3ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m POST   /api/auth/login 661.7ms
+[slow]   [32m200[0m POST   /api/auth/login 1575.8ms
+[req]    [32m200[0m POST   /api/auth/login 714.0ms
+[req]    [32m200[0m POST   /api/auth/login 872.4ms
+[req]    [32m200[0m GET    /api/examinations 151.2ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/students 321.4ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi 19.9ms user=TEACHER
+[req]    [32m200[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi 208.0ms user=CLASS_TEACHER
+[req]    [32m200[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi 66.5ms user=CLASS_TEACHER
+[req]    [32m200[0m GET    /api/examinations/seed-exam-midterm-2026/remarks 28.9ms user=SUPER_ADMINISTRATOR
+[req]    [33m403[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi/principal 15.4ms user=CLASS_TEACHER
+[req]    [32m200[0m PUT    /api/examinations/seed-exam-midterm-2026/remarks/cmw6peh4f003wuuwwlkspzqxi/principal 25.2ms user=PRINCIPAL
+[req]    [32m200[0m GET    /api/reports/documents/report-card/cmw6peh4f003wuuwwlkspzqxi.pdf 123.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/reports/documents/id-card/cmw6peh4f003wuuwwlkspzqxi.pdf 48.5ms user=SUPER_ADMINISTRATOR
+[req]    [33m401[0m GET    /api/reports/documents/id-card/cmw6peh4f003wuuwwlkspzqxi.pdf 1.0ms
+[req]    [32m200[0m POST   /api/auth/login 911.4ms
+[req]    [32m200[0m POST   /api/auth/login 855.2ms
+[req]    [32m200[0m POST   /api/auth/login 852.8ms
+[req]    [32m200[0m POST   /api/auth/login 757.0ms
+[req]    [32m200[0m POST   /api/auth/login 798.9ms
+[req]    [32m200[0m POST   /api/auth/login 919.4ms
+[req]    [32m200[0m POST   /api/auth/login 827.2ms
+[req]    [32m200[0m POST   /api/auth/login 796.9ms
+[req]    [32m200[0m GET    /api/auth/me 18.5ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 12.8ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 13.1ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/auth/me 13.5ms user=BURSAR
+[req]    [32m200[0m GET    /api/auth/me 16.3ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 15.6ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 15.5ms user=STOREKEEPER
+[req]    [33m403[0m POST   /api/users 11.0ms user=ADMINISTRATOR
+[req]    [33m403[0m PUT    /api/admin/permissions/roles/ADMINISTRATOR 36.3ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/users 24.8ms user=ADMINISTRATOR
+[req]    [33m403[0m POST   /api/users/anything/roles 13.5ms user=ADMINISTRATOR
+[req]    [32m201[0m POST   /api/users 957.2ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m PUT    /api/admin/permissions/users/does-not-exist 90.2ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m PUT    /api/admin/permissions/users/cmx391tbd0037uu5cs5n1suqz 130.8ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m DELETE /api/admin/permissions/users/cmx391tbd0037uu5cs5n1suqz/finance.view 51.5ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m POST   /api/users/cmx391tbd0037uu5cs5n1suqz/deactivate 34.4ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m POST   /api/users/anyone/roles 9.8ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admin/permissions/matrix 37.2ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admissions 113.8ms user=ADMISSION_OFFICER
+[req]    [33m403[0m GET    /api/finance/invoices 62.0ms user=ADMISSION_OFFICER
+[req]    [33m403[0m GET    /api/payroll/structures 941.2ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/notifications 29.8ms user=STUDENT
+[req]    [32m200[0m GET    /api/notifications 51.5ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 794.6ms
+[req]    [32m200[0m POST   /api/auth/login 784.5ms
+[req]    [32m200[0m POST   /api/auth/login 856.7ms
+[req]    [32m200[0m POST   /api/auth/login 905.1ms
+[req]    [32m200[0m POST   /api/auth/login 1134.6ms
+[req]    [32m200[0m POST   /api/auth/login 745.7ms
+[req]    [32m200[0m POST   /api/auth/login 1223.0ms
+[req]    [32m200[0m POST   /api/auth/login 917.8ms
+[req]    [32m200[0m GET    /api/auth/me 17.4ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 18.4ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 19.3ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/auth/me 19.5ms user=BURSAR
+[req]    [32m200[0m GET    /api/auth/me 18.1ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 29.3ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 16.5ms user=STOREKEEPER
+[req]    [33m403[0m POST   /api/users 8.0ms user=ADMINISTRATOR
+[req]    [33m403[0m PUT    /api/admin/permissions/roles/ADMINISTRATOR 35.6ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/users 20.7ms user=ADMINISTRATOR
+[req]    [33m403[0m POST   /api/users/anything/roles 10.2ms user=ADMINISTRATOR
+[req]    [32m201[0m POST   /api/users 903.3ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m PUT    /api/admin/permissions/users/does-not-exist 71.3ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m PUT    /api/admin/permissions/users/cmx392nj8004fuu5ccyp9lnjh 78.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m DELETE /api/admin/permissions/users/cmx392nj8004fuu5ccyp9lnjh/finance.view 28.7ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m POST   /api/users/cmx392nj8004fuu5ccyp9lnjh/deactivate 21.4ms user=SUPER_ADMINISTRATOR
+[req]    [33m400[0m POST   /api/users/anyone/roles 68.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admin/permissions/matrix 40.3ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admissions 65.3ms user=ADMISSION_OFFICER
+[req]    [33m403[0m GET    /api/finance/invoices 47.5ms user=ADMISSION_OFFICER
+[req]    [33m403[0m GET    /api/payroll/structures 40.5ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/finance/invoices 47.5ms user=BURSAR
+[req]    [32m200[0m GET    /api/finance/arrears 90.3ms user=BURSAR
+[req]    [33m403[0m GET    /api/admissions 67.3ms user=BURSAR
+[req]    [33m403[0m GET    /api/payroll/structures 36.1ms user=BURSAR
+[req]    [32m200[0m GET    /api/transport/routes 66.0ms user=TRANSPORT_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 39.3ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/inventory/items 63.8ms user=STOREKEEPER
+[req]    [33m403[0m GET    /api/finance/invoices 30.8ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/staff 41.2ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/payroll/structures 63.6ms user=HR_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 30.2ms user=HR_MANAGER
+[req]    [33m403[0m GET    /api/finance/invoices 32.7ms user=TEACHER
+[req]    [32m200[0m GET    /api/students 18.3ms user=TEACHER
+[req]    [36m304[0m GET    /api/notifications 67.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 69.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 35.1ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 1146.4ms
+[req]    [32m200[0m GET    /api/notifications 45.0ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admin/settings 89.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/announcements 168.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/events 175.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/dashboard/admin 790.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 25.4ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 30.9ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 61.6ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/admin/settings 126.4ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admin/permissions/matrix 124.3ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 23.8ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 22.2ms user=SUPER_ADMINISTRATOR
+[slow]   [32m200[0m POST   /api/auth/login 1630.9ms
+[req]    [32m200[0m GET    /api/academic-years 87.7ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/notifications 69.2ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/events 57.7ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 35.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/admin/settings 433.1ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/announcements 527.3ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/dashboard/admin 701.9ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 104.4ms user=STUDENT
+[req]    [32m200[0m GET    /api/auth/me 29.7ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 26.1ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/academic-years 55.4ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 75.6ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/admin/settings 98.7ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 26.0ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 19.2ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/academic-years 15.7ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/admin/settings 58.0ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 68.0ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/admin/permissions/matrix 46.7ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 20.9ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 31.6ms user=ADMINISTRATOR
+[req]    [32m200[0m POST   /api/auth/login 978.8ms
+[req]    [36m304[0m GET    /api/notifications 98.5ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/dashboard/admin 220.1ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 234.2ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/events 250.3ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/announcements 299.1ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/auth/me 23.2ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 42.5ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 52.4ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 65.0ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/admissions 135.2ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/admissions/stats 193.7ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 20.5ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 24.0ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 36.0ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 50.4ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 36.8ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 26.7ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 79.6ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 95.4ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 21.7ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 61.3ms user=ADMISSION_OFFICER
+[slow]   [32m200[0m POST   /api/auth/login 1702.8ms
+[req]    [36m304[0m GET    /api/notifications 94.1ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 114.9ms user=BURSAR
+[req]    [36m304[0m GET    /api/events 113.0ms user=BURSAR
+[req]    [36m304[0m GET    /api/announcements 792.1ms user=BURSAR
+[req]    [32m200[0m GET    /api/dashboard/admin 832.1ms user=BURSAR
+[req]    [32m200[0m GET    /api/auth/me 11.8ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 11.1ms user=BURSAR
+[slow]   [32m200[0m GET    /api/finance/invoices 6957.3ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 87.1ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 45.8ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 24.2ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 27.3ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 40.1ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 54.3ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 33.5ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 36.5ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 43.5ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 61.7ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 133.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 31.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 32.5ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 875.2ms
+[req]    [32m200[0m GET    /api/admin/settings 55.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/notifications 86.2ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/events 41.6ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/announcements 61.2ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/dashboard/admin 131.4ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 25.7ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 18.0ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 95.3ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/admin/settings 113.8ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m GET    /api/admin/permissions/matrix 52.0ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 24.3ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 24.1ms user=SUPER_ADMINISTRATOR
+[req]    [32m200[0m POST   /api/auth/login 911.4ms
+[req]    [32m200[0m GET    /api/academic-years 39.3ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/events 47.7ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/admin/settings 78.9ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/announcements 74.4ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/notifications 135.1ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/dashboard/admin 148.2ms user=ADMINISTRATOR
+[req]    [32m200[0m GET    /api/auth/me 24.4ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 48.4ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/academic-years 26.2ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 66.1ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/admin/settings 75.1ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 31.3ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 19.8ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 43.9ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/academic-years 34.9ms user=ADMINISTRATOR
+[slow]   [36m304[0m GET    /api/admin/settings 6113.5ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/admin/permissions/matrix 377.5ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 28.4ms user=ADMINISTRATOR
+[req]    [36m304[0m GET    /api/auth/me 26.8ms user=ADMINISTRATOR
+[slow]   [32m200[0m POST   /api/auth/login 2154.5ms
+[req]    [36m304[0m GET    /api/announcements 691.2ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 731.6ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/events 873.4ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 911.2ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/dashboard/admin 899.1ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/auth/me 111.1ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 48.2ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/admissions 117.9ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 838.8ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 843.3ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/admissions/stats 845.5ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 38.3ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 36.8ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 83.3ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 116.9ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 21.3ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 20.0ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 110.1ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 119.3ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 32.1ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 40.9ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 408.4ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 1135.7ms
+[req]    [36m304[0m GET    /api/notifications 81.6ms user=BURSAR
+[req]    [36m304[0m GET    /api/events 111.7ms user=BURSAR
+[req]    [36m304[0m GET    /api/announcements 136.5ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 144.4ms user=BURSAR
+[req]    [32m200[0m GET    /api/dashboard/admin 143.6ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 87.0ms user=STUDENT
+[req]    [32m200[0m GET    /api/auth/me 23.7ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 26.8ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 47.1ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 66.6ms user=BURSAR
+[req]    [32m200[0m GET    /api/finance/invoices 72.1ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 45.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 184.2ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.5ms
+[req]    [32m200[0m POST   /api/auth/refresh 241.1ms
+[req]    [36m304[0m GET    /api/notifications 233.0ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.7ms
+[req]    [32m200[0m POST   /api/auth/refresh 138.3ms
+[req]    [36m304[0m GET    /api/notifications 44.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 119.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 63.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 33.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 70.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 42.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 27.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 59.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 38.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 396.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 176.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 71.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 74.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 74.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 74.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 42.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 47.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 44.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 36.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 419.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 108.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 33.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 43.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 57.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 40.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 59.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 43.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 45.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 78.8ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 3.5ms
+[req]    [32m200[0m POST   /api/auth/refresh 206.3ms
+[req]    [36m304[0m GET    /api/notifications 217.3ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 1.6ms
+[req]    [32m200[0m POST   /api/auth/refresh 82.8ms
+[req]    [36m304[0m GET    /api/notifications 37.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 100.6ms user=STUDENT
+[slow]   [36m304[0m GET    /api/notifications 4447.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 36.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 77.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 45.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 42.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 367.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 115.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 59.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 56.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 108.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 57.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 37.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 41.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 400.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 126.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 60.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 57.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 47.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 56.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 31.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 44.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 51.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 36.1ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 1.6ms
+[req]    [32m200[0m POST   /api/auth/refresh 217.9ms
+[req]    [36m304[0m GET    /api/notifications 156.3ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 1.9ms
+[req]    [32m200[0m POST   /api/auth/refresh 127.1ms
+[req]    [36m304[0m GET    /api/notifications 55.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 43.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 41.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 58.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 110.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 62.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 402.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 129.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 59.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 130.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 31.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 56.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 426.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 71.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 64.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 134.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 57.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 60.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 46.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.8ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.1ms
+[req]    [32m200[0m POST   /api/auth/refresh 305.8ms
+[req]    [36m304[0m GET    /api/notifications 213.6ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.0ms
+[req]    [32m200[0m POST   /api/auth/refresh 122.8ms
+[req]    [36m304[0m GET    /api/notifications 52.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 48.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 137.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 55.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 45.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 44.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 413.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 137.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 56.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 47.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 45.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 496.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 128.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 131.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 56.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 62.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 48.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 47.4ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.0ms
+[req]    [32m200[0m POST   /api/auth/refresh 347.3ms
+[req]    [36m304[0m GET    /api/notifications 234.2ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.5ms
+[req]    [32m200[0m POST   /api/auth/refresh 127.0ms
+[req]    [36m304[0m GET    /api/notifications 53.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 66.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 45.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 133.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 57.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 48.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 443.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 141.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 130.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 63.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 48.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 56.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 530.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 134.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 130.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 60.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 51.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 46.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 44.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 48.2ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 0.9ms
+[req]    [32m200[0m POST   /api/auth/refresh 138.0ms
+[req]    [36m304[0m GET    /api/notifications 214.5ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 1.0ms
+[req]    [32m200[0m POST   /api/auth/refresh 82.3ms
+[req]    [36m304[0m GET    /api/notifications 37.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 147.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 58.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 62.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 70.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 48.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 63.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 518.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 108.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 132.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 64.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 44.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 46.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 61.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 304.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 154.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 62.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 133.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 48.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 46.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 56.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.9ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.7ms
+[req]    [32m200[0m POST   /api/auth/refresh 313.2ms
+[req]    [33m401[0m GET    /api/notifications 1.9ms
+[req]    [32m200[0m POST   /api/auth/refresh 18.9ms
+[req]    [36m304[0m GET    /api/notifications 265.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 141.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 163.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 167.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 69.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 167.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 58.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 159.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 63.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 323.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 381.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 166.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 173.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 68.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 160.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 42.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 46.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 374.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 327.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 176.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 171.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 72.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 151.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 53.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 47.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 51.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.6ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.4ms
+[req]    [33m401[0m GET    /api/notifications 3.1ms
+[req]    [32m200[0m POST   /api/auth/refresh 281.7ms
+[req]    [32m200[0m POST   /api/auth/refresh 268.7ms
+[req]    [36m304[0m GET    /api/notifications 106.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 206.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 158.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 152.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 73.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 65.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 65.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 65.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 140.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 197.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 367.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 152.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 154.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 63.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 45.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 52.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 47.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 340.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 383.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 115.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 120.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 40.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 39.6ms user=STUDENT
+[req]    [32m200[0m GET    /api/dashboard/student 290.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/dashboard/student 180.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 47.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 32.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 67.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 38.1ms user=STUDENT
+5:41:27 PM [tsx] change in ./src\routes\dashboard.ts Restarting...
+5:41:29 PM [tsx] change in ./src\routes\auth.ts Restarting...
+5:41:33 PM [tsx] change in ./src\routes\staff.ts Restarting...
+Meridian Academy API listening on http://localhost:5000
+Environment: development
+[req]    [33m401[0m GET    /api/notifications 51.5ms
+[req]    [32m200[0m POST   /api/auth/refresh 440.9ms
+[req]    [36m304[0m GET    /api/notifications 203.6ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 4.7ms
+[req]    [32m200[0m POST   /api/auth/refresh 169.1ms
+[req]    [36m304[0m GET    /api/notifications 54.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 72.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 38.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 103.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 32.8ms user=STUDENT
+[slow]   [36m304[0m GET    /api/notifications 2958.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 67.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 36.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 55.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 468.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 183.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 77.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 75.3ms user=STUDENT
+5:48:37 PM [tsx] change in ./src\routes\dashboard.ts Restarting...
+Meridian Academy API listening on http://localhost:5000
+Environment: development
+[req]    [36m304[0m GET    /api/notifications 239.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 674.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 82.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 57.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 75.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 150.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 76.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 66.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 59.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 67.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 616.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 133.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 68.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 133.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 69.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 70.6ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 3.9ms
+[req]    [32m200[0m POST   /api/auth/refresh 212.0ms
+[req]    [36m304[0m GET    /api/notifications 31.4ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.7ms
+[req]    [32m200[0m POST   /api/auth/refresh 32.8ms
+[req]    [36m304[0m GET    /api/notifications 32.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 66.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 57.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 383.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 149.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 69.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 93.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 83.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 35.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 70.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 58.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 43.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 55.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 418.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 237.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 87.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 106.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 65.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 172.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 71.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 77.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 65.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 74.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 468.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 131.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 65.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 88.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 67.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 83.6ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 3.8ms
+[req]    [32m200[0m POST   /api/auth/refresh 241.1ms
+[req]    [36m304[0m GET    /api/notifications 31.0ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 1.3ms
+[req]    [32m200[0m POST   /api/auth/refresh 77.6ms
+[req]    [36m304[0m GET    /api/notifications 63.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 91.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 56.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 495.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 167.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 70.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 58.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 40.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 79.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 122.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 83.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 54.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 60.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 790.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 494.0ms user=STUDENT
+[req]    [33m401[0m POST   /api/auth/login 106.9ms
+[req]    [36m304[0m GET    /api/notifications 142.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 100.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 98.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 75.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 55.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.1ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 959.1ms
+[req]    [32m200[0m GET    /api/users 75.7ms user=SUPER_ADMINISTRATOR
+[req]    [36m304[0m GET    /api/notifications 76.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 80.4ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 1018.9ms
+[req]    [32m200[0m GET    /api/notifications 218.0ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/events 215.9ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/dashboard/non-teaching 221.4ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/admin/settings 382.8ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/announcements 269.3ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/auth/me 29.0ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 20.8ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/notifications 73.3ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/admin/settings 99.9ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 18.5ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 24.5ms user=STOREKEEPER
+[slow]   [36m304[0m GET    /api/notifications 1984.5ms user=STUDENT
+[slow]   [36m304[0m GET    /api/notifications 1598.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/auth/me 781.0ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 77.4ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 28.2ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 29.1ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/notifications 282.5ms user=STOREKEEPER
+[slow]   [36m304[0m GET    /api/admin/settings 7301.2ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 27.4ms user=STOREKEEPER
+[slow]   [36m304[0m GET    /api/auth/me 1560.6ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/notifications 1264.3ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/admin/settings 1260.4ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 24.8ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 32.8ms user=STOREKEEPER
+[req]    [32m200[0m POST   /api/auth/login 1014.8ms
+[req]    [36m304[0m GET    /api/notifications 68.0ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 404.0ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/dashboard/non-teaching 401.7ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/announcements 416.3ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/events 560.3ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 25.9ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 58.3ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 85.9ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 102.2ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 50.1ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 25.0ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 53.8ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 74.9ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 23.9ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 30.7ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 100.3ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 102.9ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 19.2ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 19.5ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 35.9ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 54.5ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 48.8ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 708.8ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 19.3ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 23.0ms user=HR_MANAGER
+[slow]   [32m200[0m POST   /api/auth/login 2106.6ms
+[req]    [36m304[0m GET    /api/notifications 28.4ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 34.4ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/dashboard/non-teaching 548.3ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/events 77.5ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/announcements 98.1ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 15.4ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 16.8ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 21.5ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 21.0ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 1007.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 1464.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/auth/me 444.5ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 16.5ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 213.3ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 218.6ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/transport/routes 582.9ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/transport/summary 834.6ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 31.1ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 43.5ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 44.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.8ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 1.8ms
+[req]    [32m200[0m POST   /api/auth/refresh 88.7ms
+[req]    [36m304[0m GET    /api/notifications 31.8ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 1.1ms
+[req]    [32m200[0m POST   /api/auth/refresh 35.9ms
+[req]    [36m304[0m GET    /api/notifications 30.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 34.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 25.3ms user=STUDENT
+[slow]   [36m304[0m GET    /api/notifications 4195.8ms user=STUDENT
+[slow]   [36m304[0m GET    /api/notifications 4337.5ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 718.6ms
+[req]    [32m200[0m GET    /api/admin/settings 269.6ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/dashboard/non-teaching 159.7ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/announcements 171.9ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/events 181.6ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/notifications 446.9ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/auth/me 19.0ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 19.3ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/notifications 92.3ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/admin/settings 118.4ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 25.0ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 26.1ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/notifications 41.2ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/admin/settings 47.1ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/inventory/items 113.9ms user=STOREKEEPER
+[req]    [32m200[0m GET    /api/inventory/summary 243.2ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 112.7ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 64.4ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/notifications 102.4ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/admin/settings 118.9ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 20.1ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 21.2ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/notifications 69.3ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/admin/settings 59.5ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 22.1ms user=STOREKEEPER
+[req]    [36m304[0m GET    /api/auth/me 21.6ms user=STOREKEEPER
+[req]    [32m200[0m POST   /api/auth/login 993.6ms
+[req]    [36m304[0m GET    /api/notifications 84.6ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/events 66.4ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 115.4ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/dashboard/non-teaching 99.2ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/announcements 113.5ms user=HR_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 20.6ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 27.8ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 118.0ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 125.7ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 20.5ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 22.0ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 94.5ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 138.1ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 18.5ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 18.9ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 171.2ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 193.3ms user=HR_MANAGER
+[slow]   [36m304[0m GET    /api/auth/me 6859.3ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 13.6ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 35.5ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 50.7ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 56.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 69.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 209.9ms user=HR_MANAGER
+[req]    [36m304[0m GET    /api/notifications 53.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 79.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 97.4ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 1330.5ms
+[req]    [32m200[0m GET    /api/notifications 112.8ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/admin/settings 131.5ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/events 121.0ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/announcements 145.7ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/dashboard/non-teaching 168.4ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 31.9ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 35.2ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 81.2ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 104.5ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 31.4ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 504.0ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 46.8ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 59.6ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 28.4ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 28.0ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 66.0ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 69.4ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/transport/summary 109.0ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/transport/routes 136.3ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 26.1ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 32.1ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 38.0ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 67.9ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 23.3ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 20.0ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m POST   /api/auth/login 1347.5ms
+[req]    [36m304[0m GET    /api/notifications 220.6ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/events 203.8ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/announcements 212.8ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/dashboard/non-teaching 233.6ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 261.0ms user=ADMISSION_OFFICER
+[req]    [32m200[0m GET    /api/auth/me 32.7ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 32.9ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 68.7ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 86.0ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 30.9ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 32.9ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 93.1ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 112.7ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 47.9ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 24.0ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 89.6ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 117.7ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 37.8ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/auth/me 18.7ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 86.3ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/admin/settings 113.2ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 83.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 100.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 24.3ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 551.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 571.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 163.3ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 48.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 103.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 75.6ms user=ADMISSION_OFFICER
+[req]    [36m304[0m GET    /api/notifications 123.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.0ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 61.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 75.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 31.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 62.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 426.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 484.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 50.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 109.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 69.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 194.9ms user=STUDENT
+[req]    [32m200[0m POST   /api/auth/login 896.4ms
+[req]    [32m200[0m GET    /api/events 818.5ms user=BURSAR
+[req]    [32m200[0m GET    /api/admin/settings 1008.9ms user=BURSAR
+[req]    [32m200[0m GET    /api/notifications 1102.2ms user=BURSAR
+[req]    [32m200[0m GET    /api/announcements 1143.3ms user=BURSAR
+[req]    [32m200[0m GET    /api/dashboard/non-teaching 1174.4ms user=BURSAR
+[req]    [32m200[0m GET    /api/auth/me 104.7ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 36.4ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 700.7ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 713.4ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 39.7ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 21.5ms user=BURSAR
+[req]    [32m200[0m GET    /api/finance/student-fees 911.7ms user=BURSAR
+[req]    [32m200[0m GET    /api/finance/analytics 946.3ms user=BURSAR
+[req]    [32m200[0m GET    /api/finance/summary 955.8ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 72.2ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 86.0ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 24.2ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 24.3ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 82.8ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 98.3ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 24.7ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 26.9ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 61.4ms user=BURSAR
+[req]    [36m304[0m GET    /api/admin/settings 81.1ms user=BURSAR
+[req]    [36m304[0m GET    /api/auth/me 16.6ms user=BURSAR
+[slow]   [36m304[0m GET    /api/auth/me 6228.3ms user=BURSAR
+[req]    [36m304[0m GET    /api/notifications 347.2ms user=BURSAR
+[req]    [32m200[0m POST   /api/auth/login 949.2ms
+[req]    [32m200[0m GET    /api/notifications 72.1ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/dashboard/non-teaching 102.7ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/admin/settings 112.4ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/announcements 99.2ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/events 96.4ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/auth/me 28.8ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 23.3ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 32.2ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 55.3ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 18.9ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 20.9ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 110.3ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 125.1ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 25.9ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 37.1ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 33.7ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 54.1ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/transport/summary 80.6ms user=TRANSPORT_MANAGER
+[req]    [32m200[0m GET    /api/transport/routes 120.9ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 18.2ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 19.8ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/notifications 46.4ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/admin/settings 52.9ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 21.8ms user=TRANSPORT_MANAGER
+[req]    [36m304[0m GET    /api/auth/me 25.1ms user=TRANSPORT_MANAGER
+[req]    [33m401[0m POST   /api/auth/login 17.0ms
+[req]    [33m401[0m GET    /api/notifications 2.8ms
+[req]    [33m401[0m GET    /api/notifications 2.8ms
+[req]    [32m200[0m POST   /api/auth/refresh 59.9ms
+[req]    [32m200[0m POST   /api/auth/refresh 78.1ms
+[req]    [36m304[0m GET    /api/notifications 30.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 29.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 41.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 35.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 247.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 278.3ms user=STUDENT
+[req]    [32m200[0m GET    /api/health 2.2ms
+[req]    [36m304[0m GET    /api/notifications 105.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 94.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 136.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 241.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 177.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 29.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 43.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 39.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 341.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 356.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 88.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 49.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 35.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 539.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 232.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 66.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 70.7ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 78.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 293.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 151.3ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 63.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 35.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 44.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 178.5ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.4ms
+[req]    [32m200[0m POST   /api/auth/refresh 151.7ms
+[req]    [36m304[0m GET    /api/notifications 157.7ms user=STUDENT
+[req]    [33m401[0m GET    /api/notifications 2.0ms
+[req]    [32m200[0m POST   /api/auth/refresh 62.1ms
+[req]    [36m304[0m GET    /api/notifications 22.6ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 69.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 39.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 211.4ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 173.8ms user=STUDENT
+7:03:29 PM [tsx] change in ./src\lib\permissions.ts Rerunning...
+Meridian Academy API listening on http://localhost:5000
+Environment: development
+7:04:02 PM [tsx] change in ./src\lib\permissions.ts Restarting...
+Meridian Academy API listening on http://localhost:5000
+Environment: development
+[req]    [36m304[0m GET    /api/notifications 433.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 113.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 39.2ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 93.9ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 28.5ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 44.8ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 39.1ms user=STUDENT
+[req]    [36m304[0m GET    /api/notifications 32.8ms user=STUDENT
